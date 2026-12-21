@@ -106,7 +106,7 @@
   ],
   "dependencies": {
     "@raycast/api": "^1.101.1",
-    "@raycast/utils": "^1.17.0",
+    "@raycast/utils": "^2.3.3",
     "@tanstack/react-query": "^5.83.0",
     "dodopayments": "^2.67.0"
   },
